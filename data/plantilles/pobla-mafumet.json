@@ -1,0 +1,42 @@
+{
+  "club_id": "pobla-mafumet",
+  "temporada": "2026-27",
+  "font": "La Preferente (no oficial), consultada el 2026-12-10",
+  "verificat_amb_fcf": false,
+  "notes": [
+    "Les edats són les que indica la font; null vol dir que no consta.",
+    "Hi ha dos jugadors amb el dorsal 6 (Ruxi i Pau Raya): cal revisar-ho.",
+    "Les lesions no es guarden: són dades que canvien i el joc les gestionarà pròpiament."
+  ],
+  "jugadors": [
+    { "nom": "Juan Carlos Ferrando Mateu", "nom_curt": "Juanki", "dorsal": 25, "posicio": "Porter", "edat": 20 },
+    { "nom": "Nahuel Pérez Prestini", "nom_curt": null, "dorsal": 13, "posicio": "Porter", "edat": null },
+    { "nom": "Antonio Bioque Piquer", "nom_curt": "Bioque", "dorsal": 15, "posicio": "Central", "edat": 25 },
+    { "nom": "Cristian Márquez Sánchez", "nom_curt": null, "dorsal": null, "posicio": "Lateral dret", "edat": 33 },
+    { "nom": "Eric Mora Hernández", "nom_curt": null, "dorsal": null, "posicio": "Central", "edat": null },
+    { "nom": "Genís Torrelles Porcel", "nom_curt": null, "dorsal": 28, "posicio": "Lateral esquerre", "edat": 19 },
+    { "nom": "Guillem Barrés Ramos", "nom_curt": null, "dorsal": 12, "posicio": "Central", "edat": 20 },
+    { "nom": "Iker Adell Aliau", "nom_curt": null, "dorsal": 16, "posicio": "Defensa", "edat": 19 },
+    { "nom": "Marc Moreno Gaitán", "nom_curt": null, "dorsal": 2, "posicio": "Lateral dret", "edat": null },
+    { "nom": "Rubén Martínez Sempere", "nom_curt": null, "dorsal": 3, "posicio": "Central", "edat": 19 },
+    { "nom": "Roger Anglés Maseras", "nom_curt": "Ruxi", "dorsal": 6, "posicio": "Central", "edat": 19 },
+    { "nom": "Xavier Samper Arbo", "nom_curt": null, "dorsal": 4, "posicio": "Central", "edat": 24 },
+    { "nom": "Carles Sogorb Oliver", "nom_curt": null, "dorsal": 5, "posicio": "Lateral dret", "edat": 21 },
+    { "nom": "Alex Beamuz Aroca", "nom_curt": null, "dorsal": 8, "posicio": "Migcampista", "edat": null },
+    { "nom": "Pau Raya Bernal", "nom_curt": null, "dorsal": 6, "posicio": "Migcampista", "edat": 20 },
+    { "nom": "Manuel Pavón Colombo", "nom_curt": null, "dorsal": 10, "posicio": "Migcampista", "edat": null },
+    { "nom": "Pol Cid Pla", "nom_curt": null, "dorsal": 22, "posicio": "Mitjapunta", "edat": 21 },
+    { "nom": "Albert Querol Montañes", "nom_curt": null, "dorsal": 7, "posicio": "Migcampista", "edat": 24 },
+    { "nom": "Roger Ciuró Riudeubas", "nom_curt": null, "dorsal": 14, "posicio": "Migcampista", "edat": 21 },
+    { "nom": "Rubén Maya Pérez", "nom_curt": null, "dorsal": null, "posicio": "Migcampista", "edat": 20 },
+    { "nom": "Ubai Cardona Pons", "nom_curt": null, "dorsal": 20, "posicio": "Migcampista", "edat": null },
+    { "nom": "Joan Martínez Carrizosa", "nom_curt": null, "dorsal": 23, "posicio": "Extrem esquerre", "edat": 20 },
+    { "nom": "Joel Garrofé Salla", "nom_curt": null, "dorsal": 27, "posicio": "Davanter centre", "edat": 20 },
+    { "nom": "Joel Sánchez Gómez", "nom_curt": null, "dorsal": 17, "posicio": "Davanter centre", "edat": 21 },
+    { "nom": "José Lledó Sempere", "nom_curt": null, "dorsal": 18, "posicio": "Extrem esquerre", "edat": 19 },
+    { "nom": "Nico Aguzzi Bettini", "nom_curt": null, "dorsal": 9, "posicio": "Davanter centre", "edat": null },
+    { "nom": "Pau Cifuentes Calvo", "nom_curt": null, "dorsal": 24, "posicio": "Davanter", "edat": 19 },
+    { "nom": "Teo Pozo Gil", "nom_curt": null, "dorsal": 11, "posicio": "Extrem esquerre", "edat": 23 },
+    { "nom": "Xabi Luaces Barrenetxea", "nom_curt": null, "dorsal": 19, "posicio": "Davanter", "edat": null }
+  ]
+}
