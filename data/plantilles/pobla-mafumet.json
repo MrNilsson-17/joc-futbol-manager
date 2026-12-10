@@ -7,7 +7,7 @@
   "verificat_amb_fcf": false,
   "notes": [
     "Els noms són els que mostra BeSoccer (sovint abreujats); edat i altura, també segons la font. null vol dir que no consta.",
-    "Les posicions de BeSoccer són generals (Porter, Defensa, Migcampista, Davanter): no distingeix central, lateral ni extrem.",
+    "Les posicions guardades són només el grup general (Porter, Defensa, Migcampista, Davanter). BeSoccer pot tenir la posició concreta de cada jugador (central, lateral, extrem...): pendent de recollir-la.",
     "El dorsal 21 apareix assignat a dos jugadors (G. Parisi i Manuel Pavón).",
     "La còpia de la font és d'octubre: pot haver-hi altes i baixes posteriors.",
     "Probable: 'Lulu' (dorsal 19, davanter) és el mateix jugador que La Preferente anomena Xabi Luaces; cal confirmar-ho."
