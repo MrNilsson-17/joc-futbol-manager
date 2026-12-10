@@ -1,0 +1,33 @@
+{
+  "temporada": "2026-27",
+  "lliga": {
+    "id": "3rfef-g5",
+    "nom": "Tercera Federació, grup 5",
+    "territori": "Catalunya",
+    "nombre_equips": 18
+  },
+  "estat_dades": {
+    "fonts": ["Futbol24", "Viquipèdia"],
+    "verificat_amb_fcf": false
+  },
+  "clubs": [
+    { "id": "atletic-lleida", "nom": "CE Atlètic Lleida", "municipi": "Lleida", "provincia": "Lleida", "filial": false },
+    { "id": "badalona", "nom": "CF Badalona", "municipi": "Badalona", "provincia": "Barcelona", "filial": false },
+    { "id": "cerdanyola", "nom": "Cerdanyola del Vallès", "municipi": "Cerdanyola del Vallès", "provincia": "Barcelona", "filial": false },
+    { "id": "cornella", "nom": "UE Cornellà", "municipi": "Cornellà de Llobregat", "provincia": "Barcelona", "filial": false },
+    { "id": "europa-b", "nom": "CE Europa B", "municipi": "Barcelona", "provincia": "Barcelona", "filial": true, "filial_de": "ce-europa" },
+    { "id": "grama", "nom": "FE Grama", "municipi": "Santa Coloma de Gramenet", "provincia": "Barcelona", "filial": false },
+    { "id": "lescala", "nom": "FC L'Escala", "municipi": "L'Escala", "provincia": "Girona", "filial": false },
+    { "id": "hospitalet", "nom": "CE L'Hospitalet", "municipi": "L'Hospitalet de Llobregat", "provincia": "Barcelona", "filial": false },
+    { "id": "martinenc", "nom": "FC Martinenc", "municipi": "Barcelona", "provincia": "Barcelona", "filial": false },
+    { "id": "mollerussa", "nom": "CFJ Mollerussa", "municipi": "Mollerussa", "provincia": "Lleida", "filial": false },
+    { "id": "montanesa", "nom": "CF Montañesa", "municipi": "Barcelona", "provincia": "Barcelona", "filial": false },
+    { "id": "peralada", "nom": "CF Peralada", "municipi": "Peralada", "provincia": "Girona", "filial": false },
+    { "id": "pobla-mafumet", "nom": "Pobla de Mafumet", "municipi": "La Pobla de Mafumet", "provincia": "Tarragona", "filial": false },
+    { "id": "san-cristobal", "nom": "CP San Cristóbal", "municipi": "Barcelona", "provincia": "Barcelona", "filial": false },
+    { "id": "san-juan-atletic", "nom": "San Juan Atlètic Montcada", "municipi": "Montcada i Reixac", "provincia": "Barcelona", "filial": false },
+    { "id": "tona", "nom": "UE Tona", "municipi": "Tona", "provincia": "Barcelona", "filial": false },
+    { "id": "vilanova", "nom": "CF Vilanova Geltrú", "municipi": "Vilanova i la Geltrú", "provincia": "Barcelona", "filial": false },
+    { "id": "vilassar", "nom": "Vilassar de Mar", "municipi": "Vilassar de Mar", "provincia": "Barcelona", "filial": false }
+  ]
+}
