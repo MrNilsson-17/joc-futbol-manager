@@ -24,7 +24,7 @@
     { "id": "montanesa", "nom": "CF Montañesa", "municipi": "Barcelona", "provincia": "Barcelona", "filial": false },
     { "id": "peralada", "nom": "CF Peralada", "municipi": "Peralada", "provincia": "Girona", "filial": false },
     { "id": "pobla-mafumet", "nom": "Pobla de Mafumet", "municipi": "La Pobla de Mafumet", "provincia": "Tarragona", "filial": false },
-    { "id": "san-cristobal", "nom": "CP San Cristóbal", "municipi": "Barcelona", "provincia": "Barcelona", "filial": false },
+    { "id": "san-cristobal", "nom": "CP San Cristóbal", "municipi": "Terrassa", "provincia": "Barcelona", "filial": false },
     { "id": "san-juan-atletic", "nom": "San Juan Atlètic Montcada", "municipi": "Montcada i Reixac", "provincia": "Barcelona", "filial": false },
     { "id": "tona", "nom": "UE Tona", "municipi": "Tona", "provincia": "Barcelona", "filial": false },
     { "id": "vilanova", "nom": "CF Vilanova Geltrú", "municipi": "Vilanova i la Geltrú", "provincia": "Barcelona", "filial": false },
